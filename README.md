@@ -20,7 +20,7 @@
 
 ```text
 ╔══════════════════════════════════════════════════════════╗
-║                    NIGHTMARE115117                       ║
+║                     VaultRaider115                       ║
 ╠══════════════════════════════════════════════════════════╣
 ║                                                          ║
 ║  NAME       :: Federico Pérez                            ║
@@ -174,7 +174,7 @@ Me gusta entender **qué pasa debajo de la abstracción**: un request HTTP, una 
 
 ```text
 ╭──────────────────────────────────────────────────────────────╮
-│  federico@nightmare ~                                        │
+│  federico@VaultRaider ~                                      │
 ├──────────────────────────────────────────────────────────────┤
 │                                                              │
 │  $ neofetch                                                  │
