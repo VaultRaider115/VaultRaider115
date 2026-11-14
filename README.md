@@ -8,7 +8,7 @@
 
 <br><br>
 
-<img src="https://komarev.com/ghpvc/?username=Nightmare115117&style=for-the-badge&color=00F0FF&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=VaultRaider115&style=for-the-badge&color=00F0FF&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -136,13 +136,13 @@ Me gusta entender **qué pasa debajo de la abstracción**: un request HTTP, una 
 
 <div align="center">
 
-<img src="https://github-readme-stats-ten-jade-53.vercel.app/api?username=Nightmare115117&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=FF2A6D&text_color=FFFFFF&rank_icon=github&v=2" width="48%"/>
+<img src="https://github-readme-stats-ten-jade-53.vercel.app/api?username=VaultRaider115&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=FF2A6D&text_color=FFFFFF&rank_icon=github&v=2" width="48%"/>
 
-<img src="https://github-readme-stats-ten-jade-53.vercel.app/api/top-langs/?username=Nightmare115117&layout=compact&hide_border=true&bg_color=0D1117&title_color=B026FF&text_color=FFFFFF&v=2" width="48%"/>
+<img src="https://github-readme-stats-ten-jade-53.vercel.app/api/top-langs/?username=VaultRaider115&layout=compact&hide_border=true&bg_color=0D1117&title_color=B026FF&text_color=FFFFFF&v=2" width="48%"/>
 
 <br><br>
 
-[![GitHub Streak](https://github-readme-streak-stats-azure-beta.vercel.app?user=Nightmare115117&theme=highcontrast&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&exclude_days=Sun%2CSat&ring=EB5454&background=15%2C0E42EB%2C1CEB74)](https://git.io/streak-stats)
+[![GitHub Streak](https://github-readme-streak-stats-azure-beta.vercel.app?user=VaultRaider115&theme=highcontrast&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&exclude_days=Sun%2CSat&ring=EB5454&background=15%2C0E42EB%2C1CEB74)](https://git.io/streak-stats)
 
 </div>
 
@@ -152,7 +152,7 @@ Me gusta entender **qué pasa debajo de la abstracción**: un request HTTP, una 
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph-tawny-zeta.vercel.app/graph?username=Nightmare115117&bg_color=0D1117&color=00F0FF&line=FF2A6D&point=00FF9C&area=true&hide_border=true&custom_title=NIGHTMARE115117%20%2F%2F%20ACTIVITY%20MATRIX"/>
+<img src="https://github-readme-activity-graph-tawny-zeta.vercel.app/graph?username=VaultRaider115&bg_color=0D1117&color=00F0FF&line=FF2A6D&point=00FF9C&area=true&hide_border=true&custom_title=NIGHTMARE115117%20%2F%2F%20ACTIVITY%20MATRIX"/>
 
 </div>
 
@@ -162,7 +162,7 @@ Me gusta entender **qué pasa debajo de la abstracción**: un request HTTP, una 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Nightmare115117/Nightmare115117/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+<img src="https://raw.githubusercontent.com/Nightmare115117/VaultRaider115/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 
 </div>
 
@@ -203,7 +203,7 @@ Me gusta entender **qué pasa debajo de la abstracción**: un request HTTP, una 
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1200&pause=250&color=00F0FF&center=true&vCenter=true&width=850&lines=%5BOK%5D+Kernel+initialized;%5BOK%5D+C%2B%2B+toolchain+ready;%5BOK%5D+PostgreSQL+connection+available;%5BOK%5D+Docker+daemon+running;%5BOK%5D+k3s+cluster+ready;%5BOK%5D+Network+interface+online;%5BOK%5D+NIGHTMARE115117+ONLINE" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=1200&pause=250&color=00F0FF&center=true&vCenter=true&width=850&lines=%5BOK%5D+Kernel+initialized;%5BOK%5D+C%2B%2B+toolchain+ready;%5BOK%5D+PostgreSQL+connection+available;%5BOK%5D+Docker+daemon+running;%5BOK%5D+k3s+cluster+ready;%5BOK%5D+Network+interface+online;%5BOK%5D+VaultRaider115+ONLINE" />
 
 </div>
 
@@ -215,23 +215,23 @@ Me gusta entender **qué pasa debajo de la abstracción**: un request HTTP, una 
 
 <br><br>
 
-<a href="https://github.com/Nightmare115117">
+<a href="https://github.com/VaultRaider115">
 <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=00F0FF"/>
 </a>
 
-<a href="https://github.com/Nightmare115117?tab=repositories&q=&type=&language=c%2B%2B">
+<a href="https://github.com/VaultRaider115?tab=repositories&q=&type=&language=c%2B%2B">
 <img src="https://img.shields.io/badge/C%2B%2B-00F0FF?style=for-the-badge&logo=c%2B%2B&logoColor=000000"/>
 </a>
 
-<a href="https://github.com/Nightmare115117?tab=repositories&q=&type=&language=dockerfile">
+<a href="https://github.com/VaultRaider115?tab=repositories&q=&type=&language=dockerfile">
 <img src="https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=FFFFFF"/>
 </a>
 
-<a href="https://github.com/Nightmare115117">
+<a href="https://github.com/VaultRaider115">
 <img src="https://img.shields.io/badge/ARCH_LINUX-1793D1?style=for-the-badge&logo=archlinux&logoColor=FFFFFF"/>
 </a>
 
-<a href="https://github.com/Nightmare115117">
+<a href="https://github.com/VaultRaider115">
 <img src="https://img.shields.io/badge/K3S-FFC61C?style=for-the-badge&logo=k3s&logoColor=000000"/>
 </a>
 
