@@ -4,7 +4,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2200&pause=700&color=00F0FF&center=true&vCenter=true&width=900&lines=%3E+BOOTING+NIGHTMARE115117...;%3E+SYSTEMS+ENGINEERING+STUDENT;%3E+C%2B%2B+%7C+CROW+%7C+POSTGRESQL;%3E+LINUX+%28ARCH%29+%7C+DOCKER+%7C+K3S;%3E+SYSTEM+STATUS%3A+ONLINE_" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&duration=2200&pause=700&color=00F0FF&center=true&vCenter=true&width=900&lines=%3E+BOOTING+VAULTRAIDER115...;%3E+SYSTEMS+ENGINEERING+STUDENT;%3E+C%2B%2B+%7C+CROW+%7C+POSTGRESQL;%3E+LINUX+%28ARCH%29+%7C+DOCKER+%7C+K3S;%3E+SYSTEM+STATUS%3A+ONLINE_" />
 
 <br><br>
 
