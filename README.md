@@ -72,7 +72,6 @@ Otros repositorios: [rusttop](https://github.com/VaultRaider115/rusttop), un mon
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VaultRaider115/VaultRaider115/output/github-contribution-grid-snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/VaultRaider115/VaultRaider115/output/github-contribution-grid-snake.svg" width="100%" alt="Animación de la cuadrícula de contribuciones">
 </picture>
 
 <img src="https://readme-typing-svg.demolab.com?font=Roboto&weight=500&size=15&duration=1800&pause=600&color=D0BCFF&center=true&vCenter=true&width=800&lines=Construyo+sistemas%2C+no+solo+interfaces.;Me+interesa+entender+qu%C3%A9+ocurre+debajo+de+la+abstracci%C3%B3n.;BACKEND+%7C+SYSTEMS+%7C+INFRA+%7C+LINUX" alt="Construyo sistemas, no solo interfaces">
